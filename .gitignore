@@ -1,13 +1,17 @@
-.bash_history
-.cache/
-.devcontainer/*Marker
-.dotnet/
-.freetz-dl
-.freetz-ng
-.freetz-signature
-.gitconfig
-.ssh/
-.sudo_as_admin_successful
-.vscode-server/
-.wget-hsts
-.copilot/
+# Local development environment
+/.bash_history
+/.cache/
+/.dotnet/
+/.gitconfig
+/.ssh/
+/.sudo_as_admin_successful
+/.vscode-server/
+/.wget-hsts
+/.copilot/
+/.devcontainer/*Marker
+
+# Freetz-NG checkout, sources, and build output
+/freetz-ng/
+/.freetz-dl/
+/.freetz-ng/
+/.freetz-signature/
